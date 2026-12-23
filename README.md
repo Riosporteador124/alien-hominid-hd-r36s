@@ -10,6 +10,8 @@ Adquiere el juego en [Steam](https://store.steampowered.com/app/1285360/Alien_Ho
 
 **Versión requerida** · Windows de 32 bits · The Behemoth
 
+**Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
+
 **Rendimiento en R36S** · Hasta 60 FPS mediante interpolación según Dani. La lógica conserva 30 pasos por segundo. El contador mide los cuadros presentados y puede variar según la escena.
 
 ## Instalación
