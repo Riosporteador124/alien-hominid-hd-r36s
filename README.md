@@ -14,6 +14,19 @@ Adquiere el juego en [Steam](https://store.steampowered.com/app/1285360/Alien_Ho
 
 **Rendimiento en R36S** · Hasta 60 FPS mediante interpolación según Dani. La lógica conserva 30 pasos por segundo. El contador mide los cuadros presentados y puede variar según la escena.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Alien Hominid HD.sh](src/Alien%20Hominid%20HD.sh)
+
+El lanzador comprueba los datos originales y configura la ejecución. Los scripts de compatibilidad preparan la memoria, los gráficos y las bibliotecas.
+
+- [memory-session.sh](src/alienhominidhd/compat/memory-session.sh)
+- [native-graphics.sh](src/alienhominidhd/compat/native-graphics.sh)
+- [portcompat.sh](src/alienhominidhd/compat/portcompat.sh)
+- [portlibs.sh](src/alienhominidhd/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/alien-hominid-hd-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Instalación
 
 1. Extrae alien-hominid-hd-r36s.zip en ports/ de la microSD. Deja Alien Hominid HD.sh junto a la carpeta alienhominidhd/.
